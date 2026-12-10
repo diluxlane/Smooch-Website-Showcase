@@ -6,7 +6,7 @@ Inspired by Gireesh Kumar Reddy.
 
 ### Lipstick that winks back.
 
-A 3D lipstick storefront concept adapted by Zyberlane.
+A 3D lipstick storefront, adapted by Zyberlane.
 
 [Live Experience](https://smooch-website-zyberlane.vercel.app/) ·
 [Zyberlane](https://zyberlane.com)
@@ -19,7 +19,7 @@ A 3D lipstick storefront concept adapted by Zyberlane.
 
 ## Overview
 
-Smooch is a playful lipstick storefront concept built around an interactive 3D product stage. Shades,
+Smooch is a playful lipstick storefront built around an interactive 3D product stage. Shades,
 finishes and a cheeky tone of voice come together in a single scrolling page. Imagery is illustrative,
 prices are examples, and nothing can be bought.
 
@@ -28,8 +28,8 @@ prices are examples, and nothing can be bought.
 | | |
 |---|---|
 | Project | Smooch |
-| Category | Beauty and e-commerce concept |
-| Type | Concept, adapted with permission |
+| Category | Beauty and e-commerce |
+| Type | Adapted with permission |
 | Adapted by | Zyberlane |
 | Status | Live |
 | Source Code | Private |
